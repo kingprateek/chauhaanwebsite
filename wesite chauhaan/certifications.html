@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications & Standards | Chauhan Designers</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--clr-primary);
+            color: white;
+            padding: var(--space-8) 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: var(--space-3);
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--space-6);
+            margin: var(--space-8) 0;
+        }
+
+        .cert-card {
+            background: white;
+            border: 1px solid var(--clr-border);
+            border-radius: var(--radius-lg);
+            padding: var(--space-6);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+        }
+
+        .cert-icon {
+            width: 80px;
+            height: 80px;
+            background: var(--clr-surface);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto var(--space-4);
+            font-size: 2rem;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"><span class="logo-bold">Chauhan</span> <span
+                        class="logo-light">Designers</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="certifications.html" class="active">Certifications</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Our Quality Accreditations</h1>
+            <p>Strictly adhering to international medical device and fluid management standards.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="cert-grid">
+            <div class="cert-card">
+                <div class="cert-icon">🏆</div>
+                <h3>ISO 9001:2015</h3>
+                <p>Quality Management Systems ensuring consistent design and service protocols.</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">⚕️</div>
+                <h3>ISO 13485</h3>
+                <p>Medical Devices Quality Management for infrastructure and compliance.</p>
+            </div>
+            <div class="cert-card">
+                <div class="cert-icon">💧</div>
+                <h3>ISO 23500:2024</h3>
+                <p>Preparation and quality management of fluids for haemodialysis.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

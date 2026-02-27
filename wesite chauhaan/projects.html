@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Featured Projects | Chauhan Designers</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--clr-surface);
+            padding: var(--space-8) 0;
+            text-align: center;
+            border-bottom: 1px solid var(--clr-border);
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: var(--space-3);
+        }
+
+        .project-card {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: var(--space-6);
+            margin: var(--space-12) 0;
+            align-items: center;
+            border: 1px solid var(--clr-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            background: white;
+        }
+
+        .project-image {
+            background: var(--clr-accent);
+            height: 100%;
+            min-height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--clr-text-muted);
+            font-size: 1.2rem;
+        }
+
+        .project-details {
+            padding: var(--space-6);
+        }
+
+        .project-details h3 {
+            font-size: 1.8rem;
+            margin-bottom: var(--space-2);
+        }
+
+        .project-location {
+            color: var(--clr-secondary);
+            font-weight: 600;
+            margin-bottom: var(--space-4);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .scope-list {
+            list-style: none;
+            margin-bottom: var(--space-4);
+        }
+
+        .scope-list li {
+            margin-bottom: var(--space-2);
+            padding-left: 20px;
+            position: relative;
+        }
+
+        .scope-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--clr-primary);
+            font-weight: bold;
+        }
+
+        .testimonial-block {
+            background: var(--clr-surface);
+            padding: var(--space-4);
+            border-left: 4px solid var(--clr-secondary);
+            font-style: italic;
+            color: var(--clr-text-light);
+        }
+
+        @media (max-width: 768px) {
+            .project-card {
+                grid-template-columns: 1fr;
+            }
+
+            .project-image {
+                min-height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"><span class="logo-bold">Chauhan</span> <span
+                        class="logo-light">Designers</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="certifications.html">Certifications</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta"><a href="contact.html" class="btn btn-primary">Get Consultation</a></div>
+            <div class="mobile-menu-toggle" id="mobile-menu-toggle"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Featured Installations</h1>
+            <p>A showcase of our world-class, custom-engineered dialysis infrastructure across India.</p>
+        </div>
+    </div>
+
+    <div class="container" style="padding: var(--space-8) 0;">
+        <!-- Project 1 -->
+        <div class="project-card">
+            <div class="project-image">
+                [High-Quality Installation Photo]
+            </div>
+            <div class="project-details">
+                <h3>Apollo Mega-Clinic Wing</h3>
+                <div class="project-location">📍 New Delhi Capitol Region</div>
+                <ul class="scope-list">
+                    <li><strong>Installed Capacity:</strong> 5,000 LPH Double-stage RO Plant</li>
+                    <li><strong>Infrastructure:</strong> Full PEX piping and dead-leg free loops across 4 floors</li>
+                    <li><strong>Scale:</strong> Managing fluid dynamics for 60 concurrent machines</li>
+                    <li><strong>Scope:</strong> End-to-end turnkey project (Design to Commissioning)</li>
+                </ul>
+                <div class="testimonial-block">
+                    "Chauhan Designers delivered an incredibly complex fluid management system exactly to ISO 23500
+                    specifications. Their understanding of medical engineering is elite." <br><br><strong>— Chief
+                        Bio-Medical Engineer</strong>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+            <div class="project-image">
+                [High-Quality Machinery Photo]
+            </div>
+            <div class="project-details">
+                <h3>Sarvodaya Charitable Dialysis Trust</h3>
+                <div class="project-location">📍 Uttar Pradesh</div>
+                <ul class="scope-list">
+                    <li><strong>Installed Capacity:</strong> 1,500 LPH Single-stage RO Plant</li>
+                    <li><strong>Infrastructure:</strong> Custom SS316 distribution headers</li>
+                    <li><strong>Scale:</strong> 25 Bed Layout</li>
+                    <li><strong>Scope:</strong> RO Plant Installation, Machinery Procurement, and Staff Training</li>
+                </ul>
+                <div class="testimonial-block">
+                    "Reliability was our primary concern for our rural NGO center. The RO plant installed by Chauhan has
+                    been running flawlessly, supported by their excellent AMC program."<br><br><strong>— Trust
+                        Director</strong>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="main-footer"
+        style="background: var(--clr-primary); color: white; padding: var(--space-8) 0 var(--space-2);">
+        <div class="container footer-container text-center">
+            <h3 style="color: white; margin-bottom: var(--space-2)">Chauhan Designers</h3>
+            <p style="opacity: 0.8;">Where Health & Hospitality Meets.</p>
+        </div>
+        <div class="footer-bottom text-center mt-3"
+            style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: var(--space-2); font-size: 0.875rem; opacity: 0.7;">
+            <p>&copy; 2026 Chauhan Designers. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

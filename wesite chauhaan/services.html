@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Chauhan Designers</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--clr-primary);
+            color: white;
+            padding: var(--space-8) 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            color: white;
+            font-size: 3rem;
+            margin-bottom: var(--space-3);
+        }
+
+        .services-hub-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: var(--space-6);
+            margin: var(--space-8) 0;
+        }
+
+        .hub-card {
+            border: 1px solid var(--clr-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+            background: white;
+        }
+
+        .hub-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--clr-primary);
+        }
+
+        .hub-card-image {
+            height: 200px;
+            background: var(--clr-surface);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            border-bottom: 1px solid var(--clr-border);
+        }
+
+        .hub-card-body {
+            padding: var(--space-5);
+        }
+
+        .hub-card-body h3 {
+            margin-bottom: var(--space-3);
+            color: var(--clr-primary);
+        }
+
+        .hub-card-body p {
+            color: var(--clr-text-light);
+            margin-bottom: var(--space-4);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html"><span class="logo-bold">Chauhan</span> <span
+                        class="logo-light">Designers</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="certifications.html">Certifications</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Expert Dialysis Solutions</h1>
+            <p>From water treatment plants to complete clinic setups.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="services-hub-grid">
+            <div class="hub-card">
+                <div class="hub-card-image">💧</div>
+                <div class="hub-card-body">
+                    <h3>Dialysis RO Water Systems</h3>
+                    <p>Advanced 250 LPH to 10,000 LPH systems ensuring AAMI compliance.</p>
+                    <a href="services/ro-water-systems.html" class="btn btn-outline" style="width: 100%">Explore RO
+                        Systems</a>
+                </div>
+            </div>
+
+            <div class="hub-card">
+                <div class="hub-card-image">🏗️</div>
+                <div class="hub-card-body">
+                    <h3>Unit Design & Infrastructure</h3>
+                    <p>Complete execution including PEX/CPVC piping and drainage networks.</p>
+                    <a href="services/unit-design.html" class="btn btn-outline" style="width: 100%">Explore Unit
+                        Design</a>
+                </div>
+            </div>
+
+            <div class="hub-card">
+                <div class="hub-card-image">📊</div>
+                <div class="hub-card-body">
+                    <h3>Dialysis Center Consultancy</h3>
+                    <p>Guidance on space planning, regulatory advisory, and capacity calculation.</p>
+                    <a href="services/consultancy.html" class="btn btn-outline" style="width: 100%">Explore
+                        Consultancy</a>
+                </div>
+            </div>
+
+            <div class="hub-card">
+                <div class="hub-card-image">⚕️</div>
+                <div class="hub-card-body">
+                    <h3>Dialysis Machines</h3>
+                    <p>Sourcing and installation of premier brands like Fresenius, Nipro, and B. Braun.</p>
+                    <a href="services/dialysis-machines.html" class="btn btn-outline" style="width: 100%">Explore
+                        Machines</a>
+                </div>
+            </div>
+
+            <div class="hub-card">
+                <div class="hub-card-image">📦</div>
+                <div class="hub-card-body">
+                    <h3>Consumables Supply</h3>
+                    <p>Integrated supply chain for all necessary disposables and clinical kits.</p>
+                    <a href="services/consumables.html" class="btn btn-outline" style="width: 100%">Explore
+                        Consumables</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

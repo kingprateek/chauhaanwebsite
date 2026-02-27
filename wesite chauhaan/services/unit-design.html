@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Design & Infrastructure | Chauhan Designers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .page-header {
+            background-color: var(--clr-primary);
+            color: white;
+            padding: var(--space-8) 0;
+        }
+
+        .page-header h1 {
+            color: white;
+            margin-bottom: var(--space-3);
+        }
+
+        .content-section {
+            margin: var(--space-8) 0;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-4);
+            margin-top: var(--space-6);
+        }
+
+        .feature-card {
+            padding: var(--space-5);
+            border: 1px solid var(--clr-border);
+            border-radius: var(--radius-md);
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: var(--space-3);
+            color: var(--clr-secondary);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="../index.html"><span class="logo-bold">Chauhan</span> <span
+                        class="logo-light">Designers</span></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../services.html" class="active">Back to Services</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta"><a href="../contact.html" class="btn btn-primary">Request Quote</a></div>
+        </div>
+    </header>
+
+    <div class="page-header text-center">
+        <div class="container">
+            <h1>Dialysis Unit Design & Infrastructure</h1>
+            <p>Flawless Execution of Clinic Plumbing and Architecture</p>
+        </div>
+    </div>
+
+    <div class="container content-section">
+        <h2 style="text-align: center; margin-bottom: var(--space-6)">Architectural Integration for Hemodialysis</h2>
+        <p
+            style="text-align: center; max-width: 800px; margin: 0 auto; margin-bottom: var(--space-8); font-size: 1.1rem; color: var(--clr-text-light);">
+            We provide specialized plumbing, drainage, and material layout planning customized for dialysis machinery.
+            Every joint, curve, and connection is engineered to eliminate dead-legs and prevent bacterial growth.</p>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⛓️</div>
+                <h3>PEX & CPVC Piping</h3>
+                <p>Industry-best cross-linked polyethylene loops designed continuously to prevent biofilm accumulation.
+                </p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔌</div>
+                <h3>SS316 Push-Pull Connectors</h3>
+                <p>Durable, leak-proof, and easily sanitizable wall connectors customized for fluid transfer.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚰</div>
+                <h3>Drainage & Pressure Boosters</h3>
+                <p>Integrated chemical-resistant drainage networks and booster systems to guarantee stable line
+                    pressure.</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
